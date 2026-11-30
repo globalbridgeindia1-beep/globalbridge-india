@@ -1,0 +1,1 @@
+Upload all 8 files (7 HTML pages plus styles.css) into the ROOT of your GitHub repository globalbridge-india. Use Add file > Upload files, select all files, then Commit changes to main. Cloudflare should redeploy automatically if connected to this repository. The contact form uses mailto and does not store submissions. Test it on a phone with an email app configured.
